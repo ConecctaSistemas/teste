@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projetos profissionais de marketing, conteúdo, e-mail, lançamentos e social.">
+  <title>Projetos Profissionais | Kleber S. Lago</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="portfolio-page text-white antialiased" x-data="{ zoomImg: null }" @keydown.escape.window="zoomImg=null">
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-black/45 backdrop-blur-xl">
+    <nav class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="principal.html" class="font-display font-bold text-xl tracking-tight">
+        Kleber <span class="text-[#FF6B2B]">S. Lago</span>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm text-zinc-400">
+        <a href="principal.html" class="portfolio-link">Inicio</a>
+        <a href="projetos.html" class="portfolio-link text-white">Projetos</a>
+        <a href="curriculo.html" class="portfolio-link">Curriculo</a>
+      </div>
+      <a href="principal.html#contact" class="portfolio-cta text-sm">Whatsapp</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portfolio-hero relative overflow-hidden pt-36 pb-24">
+      <div class="portfolio-glow portfolio-glow-a"></div>
+      <div class="portfolio-glow portfolio-glow-b"></div>
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <p class="reveal text-xs uppercase tracking-[0.35em] text-[#FF6B2B] mb-6">Portfólio de alto impacto</p>
+        <h1 class="reveal d1 font-display font-bold text-5xl md:text-7xl lg:text-8xl leading-[0.95] tracking-tight max-w-5xl">
+          Projetos Profissionais
+        </h1>
+        <p class="reveal d2 mt-7 text-lg md:text-2xl text-zinc-400 max-w-3xl">
+          Marketing & Conteúdo • E-mail • Lançamentos • Social
+        </p>
+      </div>
+    </section>
+
+    <section class="portfolio-stack max-w-7xl mx-auto px-6 pb-28 space-y-20">
+      <article class="portfolio-case reveal" style="--case-color:#7c3cff">
+        <div class="portfolio-copy">
+          <span class="portfolio-category">E-mail</span>
+          <h2>Marketing Roundtable</h2>
+          <p class="portfolio-lead">Campanhas executivas com cadência, narrativa e automação para escalar conversões.</p>
+          <p>Empresa americana especializada em cursos executivos. Desenvolvimento de campanhas de e-mail marketing, conteúdos promocionais e automações para aumentar alcance, engajamento e conversões.</p>
+        </div>
+        <div class="portfolio-visual">
+          <button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel1/1.jpg', alt:'Marketing Roundtable'}" aria-label="Expandir imagem"><img class="portfolio-main-img" src="img/ftcases/Painel1/1.jpg" alt="Marketing Roundtable"></button>
+          <div class="portfolio-gallery"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel1/2.jpg', alt:'Marketing Roundtable'}" aria-label="Expandir imagem"><img src="img/ftcases/Painel1/2.jpg" alt="Marketing Roundtable"></button></div>
+        </div>
+      </article>
+
+      <article class="portfolio-case reveal" style="--case-color:#06b6d4">
+        <div class="portfolio-copy">
+          <span class="portfolio-category">E-mail</span>
+          <h2>Marketing Roundtable</h2>
+          <p class="portfolio-lead">A Roundtable oferece cursos online e presenciais com os melhores especialistas do mundo.</p>
+          <p>No e-mail ao lado foram divulgados alguns desses cursos e promoções especiais.</p>
+        </div>
+        <div class="portfolio-visual">
+          <button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel2/3.jpg', alt:'Marketing Roundtable'}" aria-label="Expandir imagem"><img class="portfolio-main-img" src="img/ftcases/Painel2/3.jpg" alt="Marketing Roundtable"></button>
+          <div class="portfolio-gallery"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel2/4.jpg', alt:'Marketing Roundtable'}" aria-label="Expandir imagem"><img src="img/ftcases/Painel2/4.jpg" alt="Marketing Roundtable"></button></div>
+        </div>
+      </article>
+
+      <article class="portfolio-case reveal" style="--case-color:#80d91d">
+        <div class="portfolio-copy">
+          <span class="portfolio-category">E-mail</span>
+          <h2>Turotest — CentroMotion</h2>
+          <p class="portfolio-lead">A Turotest, empresa do grupo CentroMotion, é líder na fabricação de produtos para diversos setores, incluindo automotivo e industrial.</p>
+          <p>Fornecedora destacada para principais montadoras agrícolas do país como CNH, Volvo, Scania, John Deere e Valtra. Para elaborar os e-mails marketing da Turotest, foi fundamental garantir uma abordagem personalizada e informativa, com informações detalhadas dos produtos, destacando sua qualidade, durabilidade e utilidade para clientes.</p>
+        </div>
+        <div class="portfolio-visual">
+          <button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel3/1.jpg', alt:'Turotest — CentroMotion'}" aria-label="Expandir imagem"><img class="portfolio-main-img" src="img/ftcases/Painel3/1.jpg" alt="Turotest — CentroMotion"></button>
+          <div class="portfolio-gallery"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel3/2.jpg', alt:'Turotest — CentroMotion'}" aria-label="Expandir imagem"><img src="img/ftcases/Painel3/2.jpg" alt="Turotest — CentroMotion"></button></div>
+        </div>
+      </article>
+
+      <article class="portfolio-case reveal compact" style="--case-color:#ff6b2b">
+        <div class="portfolio-copy"><span class="portfolio-category">Phytus Farma</span><h2>Desenvolvimento e lançamento de um novo produto</h2><p class="portfolio-lead">Na época em que trabalhava em uma empresa farmacêutica, deparei-me com a preocupante realidade do uso excessivo de medicamentos para emagrecimento, como o Ozempic, que causavam danos significativos aos usuários devido aos seus efeitos colaterais.</p><p>Reconhecendo a necessidade de uma alternativa mais segura, colaborei com P&D e iniciei um projeto após feiras e congressos para pesquisa de mercado, identificando demanda por soluções naturais e estabelecendo o objetivo de desenvolver um ativo 100% natural.</p></div>
+        <div class="portfolio-visual"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel4/2.jpg', alt:'Phytus Farma'}" aria-label="Expandir imagem"><img class="portfolio-main-img" src="img/ftcases/Painel4/2.jpg" alt="Phytus Farma"></button><div class="portfolio-gallery"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel4/Phytus%20Farma.jpg', alt:'Phytus Farma'}" aria-label="Expandir imagem"><img src="img/ftcases/Painel4/Phytus%20Farma.jpg" alt="Phytus Farma"></button></div></div>
+      </article>
+
+      <article class="portfolio-case reveal compact" style="--case-color:#f43f5e">
+        <div class="portfolio-copy"><span class="portfolio-category">Phytus Farma</span><h2>Instagram</h2><p class="portfolio-lead">Fui responsável por criar textos persuasivos e envolventes (copy) que acompanhavam as postagens, capturando a atenção do público-alvo e incentivando engajamento.</p><p>Criação de conteúdo visualmente atraente, alinhado à identidade da marca. Monitoramento de métricas e ajustes contínuos para otimização de resultados.</p></div>
+        <div class="portfolio-visual"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel5/1.jpg', alt:'Phytus Farma — Instagram'}" aria-label="Expandir imagem"><img class="portfolio-main-img" src="img/ftcases/Painel5/1.jpg" alt="Phytus Farma — Instagram"></button><div class="portfolio-gallery"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel5/2.jpg', alt:'Phytus Farma — Instagram'}" aria-label="Expandir imagem"><img src="img/ftcases/Painel5/2.jpg" alt="Phytus Farma — Instagram"></button></div></div>
+      </article>
+
+      <article class="portfolio-case reveal compact" style="--case-color:#22c55e">
+        <div class="portfolio-copy"><span class="portfolio-category">OficialDerma</span><h2>Lançamento</h2><p class="portfolio-lead">Responsável pela elaboração do slogan, tom de voz e alinhamento com os designers.</p><p>Produção de catálogos, folders, e-mail marketing e banners para a campanha.</p></div>
+        <div class="portfolio-visual"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel6/1.jpg', alt:'OficialDerma — Lançamento'}" aria-label="Expandir imagem"><img class="portfolio-main-img" src="img/ftcases/Painel6/1.jpg" alt="OficialDerma — Lançamento"></button><div class="portfolio-gallery"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel6/2.jpg', alt:'OficialDerma — Lançamento'}" aria-label="Expandir imagem"><img src="img/ftcases/Painel6/2.jpg" alt="OficialDerma — Lançamento"></button></div></div>
+      </article>
+
+      <article class="portfolio-case reveal compact" style="--case-color:#38bdf8">
+        <div class="portfolio-copy"><span class="portfolio-category">OficialFarma</span><h2>Campanha Dia das Mães 2022</h2><p class="portfolio-lead">Campanha focada em autoestima e autocuidado das mães com o slogan "a mãe tá on".</p><p>Linguagem empoderadora, incentivo ao autocuidado e alinhamento com valores e propósito da marca.</p></div>
+        <div class="portfolio-visual"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel7/1.jpg', alt:'OficialFarma — Dia das Mães 2022'}" aria-label="Expandir imagem"><img class="portfolio-main-img" src="img/ftcases/Painel7/1.jpg" alt="OficialFarma — Dia das Mães 2022"></button><div class="portfolio-gallery"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel7/2.jpg', alt:'OficialFarma — Dia das Mães 2022'}" aria-label="Expandir imagem"><img src="img/ftcases/Painel7/2.jpg" alt="OficialFarma — Dia das Mães 2022"></button></div></div>
+      </article>
+
+      <article class="portfolio-case reveal compact" style="--case-color:#a855f7">
+        <div class="portfolio-copy"><span class="portfolio-category">OficialFarma</span><h2>INFLUENCIADORES - Angela Borges</h2><p class="portfolio-lead">Na OficialFarma, todo conteúdo produzido pelos influenciadores era escrito e produzido por mim.</p><p>Muitas vezes, também estive envolvido nas contratações (avaliação de compatibilidade com a marca e negociação). Em seguida, implementação das campanhas, monitoramento de desempenho, análise de vendas e ROI, e otimização contínua.</p></div>
+        <div class="portfolio-visual"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel8/1.jpg', alt:'OficialFarma — Angela Borges'}" aria-label="Expandir imagem"><img class="portfolio-main-img" src="img/ftcases/Painel8/1.jpg" alt="OficialFarma — Angela Borges"></button><div class="portfolio-gallery"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel8/2.jpg', alt:'OficialFarma — Angela Borges'}" aria-label="Expandir imagem"><img src="img/ftcases/Painel8/2.jpg" alt="OficialFarma — Angela Borges"></button></div></div>
+      </article>
+
+      <article class="portfolio-case reveal compact" style="--case-color:#eab308">
+        <div class="portfolio-copy"><span class="portfolio-category">Phytus Farma</span><h2>INFLUENCIADORES - Esteban Velasquez</h2><p class="portfolio-lead">Na Phytus Farma, assumi a contratação de influenciadores.</p><p>Liderei desde a análise da persona e do mercado, pesquisa de compatibilidade, produção de conteúdo, análise do ROI e vendas, até feedback contínuo. Em colaboração com o Esteban, alcançamos resultados significativos em vendas e engajamento.</p></div>
+        <div class="portfolio-visual"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel9/1.jpg', alt:'Phytus Farma — Esteban Velasquez'}" aria-label="Expandir imagem"><img class="portfolio-main-img" src="img/ftcases/Painel9/1.jpg" alt="Phytus Farma — Esteban Velasquez"></button><div class="portfolio-gallery"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel9/2.jpg', alt:'Phytus Farma — Esteban Velasquez'}" aria-label="Expandir imagem"><img src="img/ftcases/Painel9/2.jpg" alt="Phytus Farma — Esteban Velasquez"></button></div></div>
+      </article>
+
+      <article class="portfolio-case reveal compact" style="--case-color:#14b8a6">
+        <div class="portfolio-copy"><span class="portfolio-category">OficialFarma</span><h2>INFLUENCIADORES - Tenente Breno</h2><p class="portfolio-lead">Processo completo: avaliação de compatibilidade, negociação, relacionamento, desenvolvimento de conteúdo.</p><p>Implementação de campanhas, monitoramento e análise de desempenho, análise de vendas e ROI, e otimização contínua.</p></div>
+        <div class="portfolio-visual single"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel10/1.jpg', alt:'OficialFarma — Tenente Breno'}" aria-label="Expandir imagem"><img class="portfolio-main-img" src="img/ftcases/Painel10/1.jpg" alt="OficialFarma — Tenente Breno"></button></div>
+      </article>
+
+      <article class="portfolio-case reveal compact" style="--case-color:#f97316">
+        <div class="portfolio-copy"><span class="portfolio-category">E-commerce Vitha</span><h2>Ômega 3</h2><p class="portfolio-lead">Textos para o e-commerce Vitha sobre Ômega 3.</p><p>Construção de conteúdo focado em SEO e copywriting.</p></div>
+        <div class="portfolio-visual"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel11/1.jpg', alt:'E-commerce Vitha — Ômega 3'}" aria-label="Expandir imagem"><img class="portfolio-main-img" src="img/ftcases/Painel11/1.jpg" alt="E-commerce Vitha — Ômega 3"></button><div class="portfolio-gallery"><button type="button" class="portfolio-image-trigger" @click="zoomImg={src:'img/ftcases/Painel11/2.jpg', alt:'E-commerce Vitha — Ômega 3'}" aria-label="Expandir imagem"><img src="img/ftcases/Painel11/2.jpg" alt="E-commerce Vitha — Ômega 3"></button></div></div>
+      </article>
+    </section>
+  <div x-show="zoomImg" x-cloak class="portfolio-lightbox" @click.self="zoomImg=null" role="dialog" aria-modal="true">
+      <button type="button" class="portfolio-lightbox-close" @click="zoomImg=null" aria-label="Fechar imagem">&times;</button>
+      <img :src="zoomImg?.src" :alt="zoomImg?.alt || 'Imagem expandida'">
+    </div>
+  </main>
+
+  <footer class="border-t border-white/10 py-8">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-zinc-500">
+      <p>&copy; <span id="year"></span> Kleber S. Lago. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+</body>
+</html>
